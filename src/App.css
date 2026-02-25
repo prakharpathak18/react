@@ -1,0 +1,123 @@
+.container {
+  background: white;
+  padding: 2rem;
+  border-radius: 16px;
+  width: 90%;
+  max-width: 600px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+.quote-box {
+  margin: 2rem 0;
+  min-height: 120px;
+}
+
+.quote {
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+.author {
+  margin-top: 0.5rem;
+  color: #555;
+}
+
+.loading {
+  font-style: italic;
+  color: #888;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+button {
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s ease;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+button:first-child {
+  background: #4caf50;
+  color: white;
+}
+
+button:first-child:hover:not(:disabled) {
+  background: #43a047;
+}
+
+button.liked {
+  background: #e91e63;
+  color: white;
+}
+
+button:not(.liked):nth-child(2) {
+  background: #ff9800;
+  color: white;
+}
+
+.stats {
+  margin-top: 1rem;
+  font-weight: bold;
+}
+
+.liked-list {
+  margin-top: 2rem;
+  text-align: left;
+}
+
+.liked-item {
+  padding: 0.8rem;
+  border-bottom: 1px solid #eee;
+}
+
+
+
+
+
+
+
+
+
+
+
+.search-input {
+  width: 100%;
+  padding: 8px;
+  margin: 10px 0 20px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.liked-item {
+  background: #f8f8f8;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+
+.remove-btn {
+  margin-top: 8px;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 6px;
+  background: #e74c3c;
+  color: white;
+  cursor: pointer;
+}
+
+.remove-btn:hover {
+  background: #c0392b;
+}
